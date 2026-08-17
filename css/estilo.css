@@ -14,6 +14,16 @@ body{
 .tipo{
     float: left;
     width: 100px;
-    height: 25px;
-    background-color: rgb(85, 15, 15);
+    height: 20px;
+    border-radius: 10px;
+    padding: 5px;
+    background-color: rgb(44, 51, 56);
 }
+
+.tipo_fire{background-color: #F08030;}
+.tipo_flying{background-color: #A890F0;}
+.tipo_water{background-color: rgb(70, 184, 255);}
+.tipo_dragon{background-color: #7038F8;}
+.tipo_grass{background-color: #78C850;}
+.tipo_poison{background-color: #A040A0;}
+.tipo_psychic{background-color: #F85888;}
